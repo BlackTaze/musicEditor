@@ -1,0 +1,14 @@
+include: package:lints/recommended.yaml
+
+formatter:
+  page_width: 120
+
+analyzer:
+  language:
+    strict-casts: true
+
+linter:
+  rules:
+    - prefer_final_locals
+    - prefer_const_constructors
+    - curly_braces_in_flow_control_structures
